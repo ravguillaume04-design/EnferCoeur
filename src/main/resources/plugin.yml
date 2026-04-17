@@ -1,0 +1,6 @@
+name: EnferCoeur
+version: 1.0.0
+main: enferplugins.enfercoeur.EnferCoeurPlugin
+api-version: 1.20
+description: Contrats partagés entre les plugins Enfer
+author: Saguime
